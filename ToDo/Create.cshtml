@@ -1,0 +1,26 @@
+﻿@model WebApplication2.Models.ToDo
+
+<h2>Thêm mới công việc</h2>
+<hr />
+
+<form asp-action="Create" method="post">
+
+    <div class="mb-2">
+        <label>Mã công việc</label>
+        <input asp-for="MaCongViec" class="form-control" />
+    </div>
+
+    <div class="mb-2">
+        <label>Tên công việc</label>
+        <input asp-for="TenCongViec" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <input asp-for="HoanThanh" />
+        <label>Trạng thái hoàn thành</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Tạo mới</button>
+    <br /><br />
+    <a asp-action="Index">Quay trở lại</a>
+</form>
